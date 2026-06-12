@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karim Hassan | Premium Frontend Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Karim Hassan, a professional Frontend Developer specializing in React, TypeScript, and high-performance, interactive user experiences.">
+    <meta name="keywords" content="Frontend Developer, React Developer, Web Developer Portfolio, Karim Hassan, JavaScript, CSS, HTML5, UI/UX">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Karim Hassan | Premium Frontend Developer Portfolio">
+    <meta property="og:description" content="Explore the projects, skills, and experience of Karim Hassan, a frontend engineer creating stunning digital products.">
+    <meta property="og:image" content="assets/profile.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glow Effects -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Header / Navbar -->
+    <header id="main-header" class="glass-header">
+        <div class="container nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="gradient-text">Karim</span>.dev
+            </a>
+            
+            <nav id="nav-menu" class="nav-links">
+                <a href="#home" class="nav-link active" id="link-home">Home</a>
+                <a href="#about" class="nav-link" id="link-about">About</a>
+                <a href="#skills" class="nav-link" id="link-skills">Skills</a>
+                <a href="#projects" class="nav-link" id="link-projects">Projects</a>
+                <a href="#experience" class="nav-link" id="link-experience">Experience</a>
+                <a href="#contact" class="nav-link" id="link-contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-outline btn-sm hide-mobile" id="cta-header">Let's Talk</a>
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-new glass-panel" id="hero-badge">
+                        <span class="badge-dot"></span> Available for Hire & Freelance
+                    </div>
+                    <h1 class="hero-title" id="hero-heading">
+                        Hey, I'm <span class="gradient-text">Karim Hassan</span>
+                    </h1>
+                    <h2 class="hero-subtitle" id="hero-typing-container">
+                        I am a <span id="typing-text" class="typed-color">Frontend Developer</span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description" id="hero-paragraph">
+                        I build highly polished, interactive, and responsive web applications with a focus on modern user experiences, pixel-perfect UI engineering, and optimized web performance.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary" id="hero-btn-work">
+                            View Work <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">
+                            Get in Touch
+                        </a>
+                    </div>
+                    <div class="hero-socials" id="hero-social-links">
+                        <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://dribbble.com" target="_blank" rel="noopener" class="social-icon" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-wrapper">
+                    <div class="image-border-glow"></div>
+                    <div class="profile-image-container glass-panel" id="hero-img-box">
+                        <img src="assets/profile.jpg" alt="Karim Hassan Profile Picture" id="hero-profile-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text" id="about-heading">About Me</h2>
+                    <p class="section-subtitle">Bridging the gap between beautiful designs and robust code</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-card glass-panel" id="about-card-text">
+                        <h3 class="about-inner-title">My Journey</h3>
+                        <p>
+                            I am a passionate frontend developer dedicated to creating intuitive and engaging digital experiences. Over the past 3 years, I have collaborated with designers, developers, and product managers to launch responsive, high-performing websites and web applications.
+                        </p>
+                        <p>
+                            My approach combines solid coding practices with a keen eye for aesthetics. I believe every detail matters—from smooth micro-animations to layout responsiveness and underlying performance metrics.
+                        </p>
+                        
+                        <div class="stats-grid" id="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-num gradient-text">3+</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num gradient-text">30+</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num gradient-text">100%</div>
+                                <div class="stat-label">Client Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-info-card glass-panel" id="about-card-info">
+                        <h3 class="about-inner-title">Personal Info</h3>
+                        <ul class="personal-info-list">
+                            <li><strong>Position:</strong> Senior Frontend Developer</li>
+                            <li><strong>Specialization:</strong> React, JavaScript, UI/UX Engineering</li>
+                            <li><strong>Education:</strong> Bachelor of Computer Science</li>
+                            <li><strong>Location:</strong> Cairo, Egypt (Available for remote work)</li>
+                            <li><strong>Languages:</strong> Arabic (Native), English (Fluent)</li>
+                        </ul>
+                        <div class="about-cta-container">
+                            <a href="#" class="btn btn-outline btn-full" id="btn-download-cv">
+                                <i class="fa-solid fa-download"></i> Download Resume
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text" id="skills-heading">Technical Skills</h2>
+                    <p class="section-subtitle">The tools and frameworks I use to bring ideas to life</p>
+                </div>
+
+                <div class="skills-grid" id="skills-container">
+                    <!-- HTML5 -->
+                    <div class="skill-card glass-panel" id="skill-html">
+                        <div class="skill-icon-wrapper html-color">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                        <h3 class="skill-name">HTML5 / CSS3</h3>
+                        <p class="skill-desc">Semantic structure, modern layouts (Grid/Flexbox), and responsive styling.</p>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+
+                    <!-- CSS3 / Tailwind -->
+                    <div class="skill-card glass-panel" id="skill-tailwind">
+                        <div class="skill-icon-wrapper tailwind-color">
+                            <i class="fa-brands fa-css3-alt"></i>
+                        </div>
+                        <h3 class="skill-name">Tailwind CSS</h3>
+                        <p class="skill-desc">Utility-first workflow, custom configuration, animations, and clean responsive rules.</p>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="skill-card glass-panel" id="skill-js">
+                        <div class="skill-icon-wrapper js-color">
+                            <i class="fa-brands fa-js"></i>
+                        </div>
+                        <h3 class="skill-name">JavaScript (ES6+)</h3>
+                        <p class="skill-desc">Asynchronous programming, DOM manipulation, state management, and modern features.</p>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" style="width: 92%"></div>
+                        </div>
+                        <span class="skill-percent">92%</span>
+                    </div>
+
+                    <!-- React -->
+                    <div class="skill-card glass-panel" id="skill-react">
+                        <div class="skill-icon-wrapper react-color">
+                            <i class="fa-brands fa-react"></i>
+                        </div>
+                        <h3 class="skill-name">React.js</h3>
+                        <p class="skill-desc">Component-based architecture, hooks, context API, state management, router, and Hooks.</p>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" style="width: 88%"></div>
+                        </div>
+                        <span class="skill-percent">88%</span>
+                    </div>
+
+                    <!-- TypeScript -->
+                    <div class="skill-card glass-panel" id="skill-ts">
+                        <div class="skill-icon-wrapper ts-color">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="skill-name">TypeScript</h3>
+                        <p class="skill-desc">Strong typing, interface structures, robust component validation, and type safety.</p>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+
+                    <!-- Git / Devops -->
+                    <div class="skill-card glass-panel" id="skill-git">
+                        <div class="skill-icon-wrapper git-color">
+                            <i class="fa-brands fa-git-alt"></i>
+                        </div>
+                        <h3 class="skill-name">Git & GitHub</h3>
+                        <p class="skill-desc">Version control, branch management, pull request reviews, and CI/CD pipelines.</p>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" style="width: 87%"></div>
+                        </div>
+                        <span class="skill-percent">87%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text" id="projects-heading">My Projects</h2>
+                    <p class="section-subtitle">A curated selection of my recent work</p>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="filter-controls" id="project-filters">
+                    <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+                    <button class="filter-btn" data-filter="react" id="filter-react">React</button>
+                    <button class="filter-btn" data-filter="vanilla" id="filter-vanilla">Vanilla JS</button>
+                    <button class="filter-btn" data-filter="uiux" id="filter-uiux">UI/UX Layout</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-panel" data-category="react" id="proj-dashboard">
+                        <div class="project-img-wrapper">
+                            <img src="assets/projects/dashboard.png" alt="SaaS Analytics Dashboard Project" class="project-img">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" rel="noopener" class="project-link-icon" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
+                                    <a href="https://demo.com" target="_blank" rel="noopener" class="project-link-icon" aria-label="View Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-tag">React / Tailwind</span>
+                            <h3 class="project-title">SaaS Analytics Dashboard</h3>
+                            <p class="project-desc">A premium SaaS admin dashboard featuring interactive chart widgets, user management, and glassmorphic styling.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-panel" data-category="react" id="proj-ecommerce">
+                        <div class="project-img-wrapper">
+                            <img src="assets/projects/ecommerce.png" alt="Luxury E-Commerce Project" class="project-img">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" rel="noopener" class="project-link-icon" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
+                                    <a href="https://demo.com" target="_blank" rel="noopener" class="project-link-icon" aria-label="View Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-tag">React / Redux / Stripe</span>
+                            <h3 class="project-title">Luxury E-Commerce Platform</h3>
+                            <p class="project-desc">A fully responsive premium e-commerce site with filter systems, dark/light modes, shopping cart, and Stripe integration.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-panel" data-category="vanilla" id="proj-agency">
+                        <div class="project-img-wrapper">
+                            <img src="assets/projects/agency.png" alt="Creative Agency Website Project" class="project-img">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" rel="noopener" class="project-link-icon" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
+                                    <a href="https://demo.com" target="_blank" rel="noopener" class="project-link-icon" aria-label="View Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-tag">Vanilla JS / CSS Animations</span>
+                            <h3 class="project-title">Creative Design Agency</h3>
+                            <p class="project-desc">An immersive agency landing page with rich custom animations, scroll transitions, and glass panels.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text" id="experience-heading">Professional Journey</h2>
+                    <p class="section-subtitle">A timeline of my professional accomplishments</p>
+                </div>
+
+                <div class="timeline" id="experience-timeline">
+                    <!-- Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel" id="exp-item-1">
+                            <span class="timeline-date gradient-text">2024 - Present</span>
+                            <h3 class="timeline-title">Senior Frontend Engineer</h3>
+                            <h4 class="timeline-company">PixelCraft Digital Solutions</h4>
+                            <p class="timeline-desc">Leading the development of modern web applications, implementing complex responsive layouts, optimization, and establishing frontend architecture standards.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel" id="exp-item-2">
+                            <span class="timeline-date gradient-text">2022 - 2024</span>
+                            <h3 class="timeline-title">Frontend Developer</h3>
+                            <h4 class="timeline-company">Innova Tech Labs</h4>
+                            <p class="timeline-desc">Built interactive web features using React and modern CSS. Collaborated closely with design teams to translate high-fidelity mockups into modular, testable UI code.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel" id="exp-item-3">
+                            <span class="timeline-date gradient-text">2021 - 2022</span>
+                            <h3 class="timeline-title">Junior Developer & Intern</h3>
+                            <h4 class="timeline-company">Alpha Systems</h4>
+                            <p class="timeline-desc">Developed HTML/CSS/JS components, fixed UI layout bugs, and participated in agile workflow processes and code review sessions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text" id="contact-heading">Get In Touch</h2>
+                    <p class="section-subtitle">Let's discuss how we can work together</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info-container">
+                        <!-- Card 1 -->
+                        <div class="contact-card glass-panel" id="contact-card-email">
+                            <div class="contact-card-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <h3>Email Me</h3>
+                                <a href="mailto:hello@karimhassan.com">hello@karimhassan.com</a>
+                                <p>Open for opportunities & chats</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="contact-card glass-panel" id="contact-card-location">
+                            <div class="contact-card-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <h3>Based In</h3>
+                                <p>Cairo, Egypt</p>
+                                <p>Available for global remote work</p>
+                            </div>
+                        </div>
+
+                        <!-- Social Media Info -->
+                        <div class="contact-card glass-panel" id="contact-card-socials">
+                            <div class="contact-card-icon">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <h3>Social Profiles</h3>
+                                <div class="contact-socials-grid">
+                                    <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+                                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass-panel" id="contact-form-card">
+                        <form id="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Your Name</label>
+                                    <input type="text" id="form-name" placeholder="John Doe" required>
+                                    <span class="error-msg" id="name-error">Please enter your name.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Your Email</label>
+                                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                                    <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" placeholder="Project Inquiry" required>
+                                <span class="error-msg" id="subject-error">Please enter a subject.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                                <span class="error-msg" id="message-error">Please write a message.</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full" id="btn-submit-form">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Karim Hassan. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn glass-panel" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JS Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
